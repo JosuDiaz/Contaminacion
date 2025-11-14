@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Apagones y eventos climáticos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <div class="logo">UN</div>
+        <div>
+          <div class="h1">Apagones y eventos climáticos</div>
+          <div class="subtitle">Impacto de tormentas, vientos e inundaciones en la red eléctrica</div>
+        </div>
+      </div>
+      <div class="breadcrumb"><a href="index.html">Inicio</a> › Apagones</div>
+    </div>
+
+    <div class="grid">
+      <!-- Repetimos las 5 tarjetas para navegación -->
+      <div class="card" data-target="section1.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">1</div>
+          <div><div class="title">Apagones y eventos climáticos</div><div class="desc">Esta página.</div></div>
+        </div>
+      </div>
+      <div class="card" data-target="section2.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">2</div>
+          <div><div class="title">ODS 7 — Energía</div><div class="desc">Ir a ODS7.</div></div>
+        </div>
+      </div>
+      <div class="card" data-target="section3.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">3</div>
+          <div><div class="title">Respaldo sostenible</div><div class="desc">Ir a respaldo.</div></div>
+        </div>
+      </div>
+      <div class="card" data-target="section4.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">4</div>
+          <div><div class="title">Proteger equipos</div><div class="desc">Ir a protección.</div></div>
+        </div>
+      </div>
+      <div class="card" data-target="section5.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">5</div>
+          <div><div class="title">Respaldo ecológico</div><div class="desc">Ir a por qué ecológico.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="article">
+        <h3>Resumen</h3>
+        <p>La ONU, mediante informes del <strong>UNDRR (Global Assessment Report)</strong>, identifica que el incremento en la frecuencia e intensidad de fenómenos meteorológicos extremos (tormentas, vientos, inundaciones) está provocando más fallas en la infraestructura eléctrica y mayores interrupciones de servicios esenciales. Estos eventos dañan líneas, subestaciones y equipos críticos, lo que genera apagones con impactos sobre salud, comunicaciones y economía. 1</p>
+
+        <h4>Recomendaciones clave (breve)</h4>
+        <ul>
+          <li>Evaluaciones de riesgo local para redes eléctricas.</li>
+          <li>Modernización y soterramiento de líneas donde sea viable.</li>
+          <li>Integración de sistemas de respaldo en instalaciones críticas.</li>
+        </ul>
+
+        <div class="sources">
+          Lecturas UNDRR: Global Assessment Report.
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <a class="btn" href="index.html">Volver al inicio</a>
+        <a class="btn" href="section3.html">Ir a Respaldo</a>
+      </div>
+    </div>
+  </div>
+
+<script>
+function zoomThenGo(e){
+  const card = e.currentTarget;
+  card.classList.add('zoom');
+  const target = card.getAttribute('data-target');
+  setTimeout(()=> window.location.href = target, 180);
+}
+</script>
+</body>
+</html>

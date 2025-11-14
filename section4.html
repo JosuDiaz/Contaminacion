@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proteger equipos y datos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <div class="logo">UN</div>
+        <div>
+          <div class="h1">Proteger equipos y datos</div>
+          <div class="subtitle">Cómo los apagones afectan servicios críticos</div>
+        </div>
+      </div>
+      <div class="breadcrumb"><a href="index.html">Inicio</a> › Proteger equipos</div>
+    </div>
+
+    <div class="grid">
+      <!-- 5 tarjetas -->
+      <div class="card" data-target="section1.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">1</div><div><div class="title">Apagones</div><div class="desc">Ir a apagones</div></div></div></div>
+      <div class="card" data-target="section2.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">2</div><div><div class="title">ODS7</div><div class="desc">Ir a ODS7</div></div></div></div>
+      <div class="card" data-target="section3.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">3</div><div><div class="title">Respaldo</div><div class="desc">Ir a respaldo</div></div></div></div>
+      <div class="card" data-target="section4.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">4</div><div><div class="title">Proteger</div><div class="desc">Esta página</div></div></div></div>
+      <div class="card" data-target="section5.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">5</div><div><div class="title">Ecológico</div><div class="desc">Ir a ecológico</div></div></div></div>
+    </div>
+
+    <div class="content">
+      <div class="article">
+        <h3>Impactos y medidas</h3>
+        <p>Un apagón repentino puede causar pérdida de información, daño a hardware y la interrupción de servicios críticos (hospitales, centros de datos, comunicaciones). La ONU recomienda priorizar la protección de infraestructuras esenciales y la adopción de tecnologías de respaldo limpias para evitar daños mayores. Entre las medidas prácticas: alimentación ininterrumpida para equipos críticos (UPS), pruebas periódicas, y planes de continuidad con respaldo energético renovable. 7</p>
+
+        <h4>Consejo rápido</h4>
+        <p>Mantén copias de seguridad regulares, sistemas UPS en servidores y considera baterías solares para instalaciones clave.</p>
+
+        <div class="sources">Fuente: UNDRR y reportes relacionados con impacto en servicios.</div>
+      </div>
+
+      <div class="footer-nav">
+        <a class="btn" href="index.html">Inicio</a>
+        <a class="btn" href="section3.html">Ir a Respaldo</a>
+      </div>
+    </div>
+  </div>
+
+<script>
+function zoomThenGo(e){ const card=e.currentTarget; card.classList.add('zoom'); const t=card.getAttribute('data-target'); setTimeout(()=>window.location.href=t,180); }
+</script>
+</body>
+</html>

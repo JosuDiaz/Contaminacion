@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Por qué un respaldo ecológico</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <div class="logo">UN</div>
+        <div>
+          <div class="h1">Por qué un respaldo ecológico</div>
+          <div class="subtitle">Menos contaminación, más resiliencia</div>
+        </div>
+      </div>
+      <div class="breadcrumb"><a href="index.html">Inicio</a> › Respaldo ecológico</div>
+    </div>
+
+    <div class="grid">
+      <!-- 5 tarjetas -->
+      <div class="card" data-target="section1.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">1</div><div><div class="title">Apagones</div><div class="desc">Ir a apagones</div></div></div></div>
+      <div class="card" data-target="section2.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">2</div><div><div class="title">ODS7</div><div class="desc">Ir a ODS7</div></div></div></div>
+      <div class="card" data-target="section3.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">3</div><div><div class="title">Respaldo</div><div class="desc">Ir a respaldo</div></div></div></div>
+      <div class="card" data-target="section4.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">4</div><div><div class="title">Proteger</div><div class="desc">Ir a protección</div></div></div></div>
+      <div class="card" data-target="section5.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">5</div><div><div class="title">Ecológico</div><div class="desc">Esta página</div></div></div></div>
+    </div>
+
+    <div class="content">
+      <div class="article">
+        <h3>Razones para preferir respaldo ecológico</h3>
+        <p>Los sistemas ecológicos —baterías, solar con almacenamiento, micro-redes— evitan los problemas de generadores tradicionales como emisiones, ruido y dependencia de combustibles. Además, ayudan a cumplir metas de mitigación y a la vez mejoran resiliencia local; muchas agencias de la ONU trabajan en guías para escalar estas opciones en regiones vulnerables. 9</p>
+
+        <h4>Características deseables</h4>
+        <ul>
+          <li>Activación automática al caer la red.</li>
+          <li>Capacidad suficiente para horas críticas y cargas esenciales.</li>
+          <li>Mantenimiento sencillo y protocolos de seguridad.</li>
+        </ul>
+
+        <div class="sources">Fuentes: UNEP y análisis regionales sobre almacenamiento.</div>
+      </div>
+
+      <div class="footer-nav">
+        <a class="btn" href="index.html">Inicio</a>
+        <a class="btn" href="section4.html">Ir a Proteger equipos</a>
+      </div>
+    </div>
+  </div>
+
+<script>
+function zoomThenGo(e){ const card=e.currentTarget; card.classList.add('zoom'); const t=card.getAttribute('data-target'); setTimeout(()=>window.location.href=t,180); }
+</script>
+</body>
+</html>

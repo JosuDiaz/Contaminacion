@@ -1,0 +1,185 @@
+/* styles.css - Estilos compartidos para index y secciones */
+:root{
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --accent:#2b6cb0;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --shadow: 0 6px 20px rgba(31,41,55,0.08);
+  --radius:14px;
+  --gap:20px;
+  --maxw:1100px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: linear-gradient(180deg,#e9f0fb, var(--bg));
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:40px 18px;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  font-size:16px;
+}
+
+/* Contenedor centrado */
+.container{
+  width:100%;
+  max-width:var(--maxw);
+  margin:0 auto;
+}
+
+/* Header */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:10px;
+  margin-bottom:18px;
+}
+.brand{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+.logo{
+  width:56px;
+  height:56px;
+  background:linear-gradient(135deg,#60a5fa,#2563eb);
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-weight:700;
+  box-shadow: var(--shadow);
+  font-size:20px;
+}
+.h1{
+  font-size:20px;
+  font-weight:700;
+  line-height:1.05;
+}
+.subtitle{color:var(--muted); font-size:13px}
+
+/* Grid de tarjetas */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:var(--gap);
+}
+@media (max-width:720px){
+  .grid{grid-template-columns:1fr}
+}
+
+/* Tarjeta principal (cuadro) */
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:18px;
+  box-shadow:var(--shadow);
+  cursor:pointer;
+  transition: transform 220ms cubic-bezier(.2,.9,.2,1), box-shadow 220ms;
+  position:relative;
+  overflow:hidden;
+  min-height:120px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.card:hover{
+  transform:translateY(-6px) scale(1.02);
+  box-shadow:0 20px 40px rgba(31,41,55,0.12);
+}
+.card .title{
+  font-weight:700;
+  font-size:18px;
+  margin-bottom:6px;
+}
+.card .desc{
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* Zoom-animation class applied on click */
+.zoom {
+  transform: scale(1.08);
+  transition: transform 180ms ease-in;
+}
+
+/* Contenedor de contenido principal */
+.content{
+  margin-top:20px;
+  background:transparent;
+}
+
+/* Texto informativo / artículo */
+.article{
+  background:linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.9));
+  border-radius:12px;
+  padding:18px;
+  box-shadow: var(--shadow);
+  margin-top:12px;
+  color:var(--text);
+  line-height:1.55;
+  font-size:15px;
+}
+
+/* Botones de navegación al pie */
+.footer-nav{
+  display:flex;
+  gap:10px;
+  margin-top:14px;
+  flex-wrap:wrap;
+}
+.btn{
+  padding:8px 12px;
+  border-radius:10px;
+  background:transparent;
+  border:1px solid rgba(31,41,55,0.06);
+  font-size:14px;
+  color:var(--accent);
+  cursor:pointer;
+  text-decoration:none;
+}
+
+/* Caja de fuentes */
+.sources{
+  margin-top:14px;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* Pequeño breadcrumb */
+.breadcrumb{
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+
+/* Footer pequeño */
+.small-footer{
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  margin-top:26px;
+}
+
+/* Iconos sencillos en las tarjetas */
+.icon{
+  width:42px;
+  height:42px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(180deg,#eef6ff,#f8fbff);
+  font-weight:700;
+  color:var(--accent);
+  box-shadow:0 6px 18px rgba(43,108,176,0.06);
+}

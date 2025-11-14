@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Apagones y Resiliencia — Resumen ONU</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <div class="logo">UN</div>
+        <div>
+          <div class="h1">La ONU y la resiliencia energética</div>
+          <div class="subtitle">Jennifer Karina Vasquez Aguilar, Josué Neftalí Vicente Díaz</div>
+        </div>
+      </div>
+      <div class="breadcrumb">Inicio › Resumen</div>
+    </div>
+
+    <!-- Grid de 5 cuadros -->
+    <div class="grid" id="grid">
+      <div class="card" data-target="section1.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">1</div>
+          <div>
+            <div class="title">Apagones y eventos climáticos</div>
+            <div class="desc">Cómo tormentas, vientos e inundaciones afectan la red eléctrica.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-target="section2.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">2</div>
+          <div>
+            <div class="title">ODS 7 — Energía confiable</div>
+            <div class="desc">El objetivo de energía asequible, segura y moderna para todos.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-target="section3.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">3</div>
+          <div>
+            <div class="title">Respaldo sostenible</div>
+            <div class="desc">Baterías, solar con almacenamiento y micro-redes como alternativas.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-target="section4.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">4</div>
+          <div>
+            <div class="title">Proteger equipos y datos</div>
+            <div class="desc">Riesgos para centros de salud, educación y centros de datos.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-target="section5.html" onclick="zoomThenGo(event)">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="icon">5</div>
+          <div>
+            <div class="title">Por qué un respaldo ecológico</div>
+            <div class="desc">Ventajas frente a generadores tradicionales.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="article">
+        <strong>Información adicional (resumida):</strong>
+        <p>
+          Los informes de la ONU y agencias asociadas subrayan que el aumento en la frecuencia y severidad
+          de eventos climáticos está incrementando interrupciones en redes eléctricas; por ello las políticas
+          públicas deben priorizar la resiliencia de la infraestructura, promover sistemas de respaldo limpios
+          (baterías, solar+almacenamiento, micro-redes) y proteger instalaciones críticas (salud, educación,
+          comunicaciones). Las soluciones de almacenamiento reducen dependencias de combustibles fósiles y facilitan
+          la continuidad operativa en emergencias.
+        </p>
+
+        <div class="sources">
+          Fuentes: UNDRR (GAR), UNEP y ONU ODS — ver páginas de cada sección para citas detalladas.
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <a class="btn" href="section1.html">Ir a: Apagones</a>
+        <a class="btn" href="section2.html">Ir a: ODS 7</a>
+        <a class="btn" href="section3.html">Ir a: Respaldo</a>
+        <a class="btn" href="section4.html">Ir a: Proteger datos</a>
+        <a class="btn" href="section5.html">Ir a: Por qué ecológico</a>
+      </div>
+
+      <div class="small-footer">Diseño sencillo — páginas separadas en HTML + CSS | Hecho para editar fácilmente</div>
+    </div>
+  </div>
+
+<script>
+/* Función: aplicar efecto zoom rápido y luego navegar */
+function zoomThenGo(e){
+  const card = e.currentTarget;
+  card.classList.add('zoom');
+  const target = card.getAttribute('data-target');
+  // esperar el micro-tiempo de la animación (no bloqueamos al usuario demasiado)
+  setTimeout(()=> window.location.href = target, 180);
+}
+</script>
+</body>
+</html>

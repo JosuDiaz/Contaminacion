@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Respaldo sostenible</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <div class="logo">UN</div>
+        <div>
+          <div class="h1">Sistemas de respaldo sostenibles</div>
+          <div class="subtitle">Baterías, solar con almacenamiento y micro-redes</div>
+        </div>
+      </div>
+      <div class="breadcrumb"><a href="index.html">Inicio</a> › Respaldo</div>
+    </div>
+
+    <div class="grid">
+      <!-- 5 tarjetas repetidas -->
+      <div class="card" data-target="section1.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">1</div><div><div class="title">Apagones</div><div class="desc">Ir a apagones</div></div></div></div>
+      <div class="card" data-target="section2.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">2</div><div><div class="title">ODS7</div><div class="desc">Ir a ODS7</div></div></div></div>
+      <div class="card" data-target="section3.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">3</div><div><div class="title">Respaldo</div><div class="desc">Esta página</div></div></div></div>
+      <div class="card" data-target="section4.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">4</div><div><div class="title">Proteger</div><div class="desc">Ir a proteger</div></div></div></div>
+      <div class="card" data-target="section5.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">5</div><div><div class="title">Ecológico</div><div class="desc">Ir a ecológico</div></div></div></div>
+    </div>
+
+    <div class="content">
+      <div class="article">
+        <h3>Opciones recomendadas por agencias de la ONU</h3>
+        <p>UNEP y ONU-Energía han resaltado la importancia de <strong>sistemas de almacenamiento</strong> (baterías de ion-litio, almacenamiento distribuido), soluciones solares con baterías y micro-redes renovables para garantizar continuidad durante apagones y reducir emisiones. Estas tecnologías permiten mantener en funcionamiento centros de salud, comunicaciones y otros servicios críticos cuando la red principal falla. 5</p>
+
+        <h4>Ventajas</h4>
+        <ul>
+          <li>Arranque automático y tiempo de respuesta rápido.</li>
+          <li>Reducción de emisiones frente a generadores diésel.</li>
+          <li>Posibilidad de operar desconectadas como micro-redes.</li>
+        </ul>
+
+        <div class="sources">Fuentes: UNEP y documentos técnicos sobre almacenamiento energético./div>
+      </div>
+
+      <div class="footer-nav">
+        <a class="btn" href="index.html">Inicio</a>
+        <a class="btn" href="section4.html">Ir a Proteger equipos</a>
+      </div>
+    </div>
+  </div>
+
+<script>
+function zoomThenGo(e){ const card=e.currentTarget; card.classList.add('zoom'); const t=card.getAttribute('data-target'); setTimeout(()=>window.location.href=t,180); }
+</script>
+</body>
+</html>

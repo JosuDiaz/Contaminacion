@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ODS 7 — Energía asequible y confiable</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <div class="logo">UN</div>
+        <div>
+          <div class="h1">ODS 7 — Energía asequible y confiable</div>
+          <div class="subtitle">Acceso universal a energía segura, sostenible y moderna</div>
+        </div>
+      </div>
+      <div class="breadcrumb"><a href="index.html">Inicio</a> › ODS 7</div>
+    </div>
+
+    <div class="grid">
+      <!-- mismas 5 tarjetas -->
+      <div class="card" data-target="section1.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">1</div><div><div class="title">Apagones</div><div class="desc">Ir a apagones</div></div></div></div>
+      <div class="card" data-target="section2.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">2</div><div><div class="title">ODS 7</div><div class="desc">Esta página</div></div></div></div>
+      <div class="card" data-target="section3.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">3</div><div><div class="title">Respaldo</div><div class="desc">Ir a respaldo</div></div></div></div>
+      <div class="card" data-target="section4.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">4</div><div><div class="title">Proteger</div><div class="desc">Ir a proteger</div></div></div></div>
+      <div class="card" data-target="section5.html" onclick="zoomThenGo(event)"><div style="display:flex;gap:12px;align-items:center"><div class="icon">5</div><div><div class="title">Ecológico</div><div class="desc">Ir a ecológico</div></div></div></div>
+    </div>
+
+    <div class="content">
+      <div class="article">
+        <h3>¿Qué dice el ODS 7?</h3>
+        <p>El Objetivo de Desarrollo Sostenible 7 busca garantizar el acceso a una energía asequible, segura, sostenible y moderna para todos. Parte de su énfasis es la <strong>confiabilidad</strong> del suministro —es decir, evitar interrupciones que ponen en riesgo servicios básicos—, y el fomento de tecnologías limpias y eficiencia energética. 3</p>
+
+        <h4>Implicaciones prácticas</h4>
+        <ul>
+          <li>Políticas que promuevan infraestructura resiliente.</li>
+          <li>Inversión en capacidad de almacenamiento para reducir vulnerabilidad.</li>
+          <li>Sistemas descentralizados (micro-redes) para comunidades remotas.</li>
+        </ul>
+
+        <div class="sources">
+          Ver página de la ONU: Objetivo 7 — Energía. 
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <a class="btn" href="index.html">Volver</a>
+        <a class="btn" href="section5.html">Ir a Por qué ecológico</a>
+      </div>
+    </div>
+  </div>
+
+<script>
+function zoomThenGo(e){ const card=e.currentTarget; card.classList.add('zoom'); const t=card.getAttribute('data-target'); setTimeout(()=>window.location.href=t,180); }
+</script>
+</body>
+</html>
